@@ -821,7 +821,7 @@ MonoBehaviour:
   _lookTarget: {fileID: 484101053}
   _bulletPrefab: {fileID: 4354161960585268875, guid: 56554ffdc8057754784535aa10d2304f, type: 3}
   _shotPoint: {fileID: 1549148494}
-  _shotPower: 20
+  _shotPower: 1000
 --- !u!1 &1549148493
 GameObject:
   m_ObjectHideFlags: 0
@@ -976,6 +976,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1922850075}
+  - component: {fileID: 1922850076}
   m_Layer: 0
   m_Name: EnemySpawner
   m_TagString: Untagged
@@ -998,6 +999,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1922850076
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1922850074}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd78a46213732be409944be4746e34bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Enemy
+  _spawnPrefab: {fileID: 2199264485464027634, guid: e07fb3a7c07a8274586988352fbe29c9, type: 3}
+  _spawnInterval: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
